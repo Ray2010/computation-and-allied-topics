@@ -11,7 +11,7 @@ The purpose of this project is to compare complementary approaches to mathematic
 
 Lean 4 is the formal proof component: its kernel checks the proof term. SymPy and MATLAB provide symbolic computational checks; their successful execution is supporting computational evidence, not a substitute for Lean's formal verification.
 
-## Project files
+## Main Project files
 
 ```text
 mathematical-proofs/
